@@ -11,7 +11,8 @@ RazorPath is an independent academic exploration tool designed to help Universit
 - Interactive course dependency map with prerequisite and future-course highlighting
 - Course descriptions, credit hours, corequisites and catalog references
 - Browsing by academic subject and department
-- Degree requirement exploration and personal planning tools
+- Interactive Course Progression page with subject-based prerequisite paths, independent of majors
+- Dedicated Degree Requirements and Degree Planner pages
 - Read-only public catalog, with student planning progress stored locally in the browser
 
 ## Project status
